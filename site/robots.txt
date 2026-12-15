@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lomax-amirmushich.vercel.app/sitemap.xml
